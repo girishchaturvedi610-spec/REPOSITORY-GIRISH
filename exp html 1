@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Curriculum</title>
+</head>
+<body>
+    <h1>B.Tech CSE (AIML) - Course Curriculum</h1>
+    <p>
+        Welcome to the <b>first-semester</b> academic overview. Students must follow
+        <i>lab guidelines</i> and maintain <u>75% attendance</u> for practical evaluation.
+    </p>
+    <p>
+        Special Symbols Reference: &copy; 2026 &nbsp;|&nbsp; &lt;HTML&gt; &nbsp;|&nbsp;
+        A &amp; B &nbsp;|&nbsp; &le; &ge; &nbsp;|&nbsp; &rarr;
+    </p>
+
+    <h2>1. Core Subjects (Ordered List)</h2>
+    <ol>
+        <li>Programming in C++</li>
+        <li>Web Development (HTML &amp; CSS)</li>
+        <li>Applied Physics</li>
+        <li>Linear Algebra &amp; Statistics</li>
+    </ol>
+
+    <h2>2. Lab &amp; Reference Tools (Unordered List)</h2>
+    <ul>
+        <li>VS Code Editor</li>
+        <li>Git &amp; Version Control</li>
+        <li>Scientific Calculator</li>
+    </ul>
+
+    <h2>3. Key Terms (Description List)</h2>
+    <dl>
+        <dt>Semantic HTML</dt>
+        <dd>Using meaningful tags like header, main, section, and footer.</dd>
+        <dt>Responsive Layout</dt>
+        <dd>Adapting page structure across desktop, tablet, and mobile screens.</dd>
+    </dl>
+
+    <h2>4. Nested &amp; Mixed List (Syllabus Modules)</h2>
+    <ol>
+        <li>
+            Module 1: Web Basics
+            <ul>
+                <li>Tags, Attributes, and Lists</li>
+                <li>Forms and Validation</li>
+            </ul>
+        </li>
+        <li>
+            Module 2: Styling
+            <ul>
+                <li>Box Model</li>
+                <li>Flexbox &amp; Grid</li>
+            </ul>
+        </li>
+    </ol>
+</body>
+</html>
