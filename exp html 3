@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Timetable</title>
+</head>
+<body>
+    <h1>College Timetable</h1>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <caption>B.Tech 1st Year - Weekly Timetable</caption>
+        <thead>
+            <tr>
+                <th>Day / Time</th>
+                <th>09:00 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 11:30</th>
+                <th>11:30 - 01:30</th>
+                <th>01:30 - 02:30</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>Monday</th>
+                <td>C++</td>
+                <td>Web Dev</td>
+                <td rowspan="3">Break</td>
+                <td colspan="2">
+                    <table border="1" cellpadding="4" cellspacing="0">
+                        <caption>Web Lab Split</caption>
+                        <tr>
+                            <th>Batch A</th>
+                            <td>HTML/CSS Lab</td>
+                        </tr>
+                        <tr>
+                            <th>Batch B</th>
+                            <td>Git Practice</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <th>Tuesday</th>
+                <td colspan="2">Applied Physics</td>
+                <td>Linear Algebra</td>
+                <td>Essentials of AI</td>
+            </tr>
+            <tr>
+                <th>Wednesday</th>
+                <td>Electrical Engg.</td>
+                <td>C++</td>
+                <td>Environmental Studies</td>
+                <td>Mentoring</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
