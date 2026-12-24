@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+</head>
+<body>
+    <h2>Student Admission Form</h2>
+    <form action="#" method="post">
+        <label>Name:</label><br>
+        <input type="text" name="name" placeholder="Full name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="example@domain.com" required><br><br>
+
+        <label>Mobile No:</label><br>
+        <input type="tel" name="mobile" placeholder="10-digit number" pattern="[0-9]{10}" maxlength="10" required><br><br>
+
+        <label>DOB:</label><br>
+        <input type="date" name="dob" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other<br><br>
+
+        <label>Course:</label><br>
+        <select name="course" required>
+            <option value="" disabled selected>-- Select Course --</option>
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="bsc">B.Sc</option>
+            <option value="mca">MCA</option>
+        </select><br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="3" placeholder="Enter address" required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
